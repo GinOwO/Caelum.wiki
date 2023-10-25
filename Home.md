@@ -4,9 +4,9 @@ This contains a list of supported instructions(WIP)
 These are part of the standard x86_64 instruction set
 | Instruction | Description                                              |
 |-------------|----------------------------------------------------------|
-| `MOV`       | Memory move. Implemented as a special case in `interpreter.cpp`.            |
+| `MOV`       | Memory move.             |
 | `XCHG`      | Exchange the values of two operands.                     |
-| `LEA`       | Load effective address. Implemented as a special case in `interpreter.cpp`. |
+| `LEA`       | Load effective address. |
 | `INC`       | Increment the value of a register or memory location.    |
 | `ADD`       | Add two operands and store the result.                   |
 | `DEC`       | Decrement the value of a register or memory location.    |
