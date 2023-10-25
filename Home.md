@@ -75,5 +75,11 @@ These are part of the standard x86_64 instruction set
 These are instructions that are not part of the x86_64 instruction set.
 | Instruction | Description                                              |
 |-------------|----------------------------------------------------------|
-| `PUTS`      | Print a number to the console.                           |
+| `DB`        | Load comma separated values into memory locations starting from 5000h. |
+| `PUTU`      | Print an unsigned 64bit integer(hex) to console from RAX.         |
+| `PUTI`      | Print an signed 64bit integer(hex) to console from RAX.           |
+| `PUTC`      | Print an unsigned char(8bit char) to console from AL.             |
+| `PUTD`      | Print an 64bit double floating point number to console from RAX.  |
+| `PUTCH`     | Print an unsigned char(8bit char) to console.            |
+| `PUTS`      | Print string from location created by DB until null character is encountered. |
 | `FLUSH`     | Flush the out buffer.                                    |
